@@ -1,0 +1,36 @@
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    min-width: 300px;
+   }
+.box{
+    background-color: red;
+    height: 200px;
+    width: 200px;
+    margin: 10px;
+    border-radius: 15px;
+    display: flex;
+         
+}
+@media (max-width: 1200px){
+    .box{
+        background-color: blue;
+        max-width: 800px;
+    }
+}
+@media (max-width: 1000px){
+    .box{
+        background-color: green;
+        max-width: 500px;
+    }
+    
+}
+
+@media(max-width:750px){
+    .box{
+        background-color: aliceblue;
+        max-width: 1000px;
+    }
+}
+
